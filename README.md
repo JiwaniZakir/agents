@@ -117,9 +117,12 @@ The [`examples/`](examples) directory has self-contained demos covering most SDK
 
 There are also examples using the [OpenAI Agents SDK](https://openai.github.io/openai-agents-js/) in [`openai-sdk/`](openai-sdk).
 
-Run any example locally:
+Run any example locally (examples depend on the `agents` workspace package, so you must install from the repo root first):
 
 ```sh
+git clone https://github.com/cloudflare/agents
+cd agents
+npm install          # install from the repo root to set up workspaces
 cd examples/playground
 npm run dev
 ```

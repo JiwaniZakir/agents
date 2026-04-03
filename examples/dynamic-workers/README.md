@@ -7,8 +7,11 @@ Demonstrates [Dynamic Worker Loaders](https://developers.cloudflare.com/workers/
 ## Get started
 
 ```sh
-npm install   # from the repo root
-npm start     # from this directory
+git clone https://github.com/cloudflare/agents
+cd agents
+npm install          # from the repo root to set up workspaces
+cd examples/dynamic-workers
+npm start
 ```
 
 ## How it works
